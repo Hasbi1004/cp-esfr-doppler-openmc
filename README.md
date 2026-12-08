@@ -24,6 +24,8 @@ Total 30 simulasi (5 P/D × 6 temperatur), ditambah 2 simulasi ulang P/D 1,25 pa
 | `rerun_pd125.py` | Simulasi ulang P/D 1,25 dengan seed berbeda untuk uji statistik |
 | `analisis_hasil.ipynb` | Pengolahan data, tabel, dan grafik Bab V |
 | `hasil/` | Ringkasan k_inf, reaktivitas, dan konstanta Doppler setiap simulasi |
+| `tabel_bab5/` | Tabel Bab V hasil keluaran notebook (CSV) |
+| `gambar_bab5/` | Gambar Bab V hasil keluaran notebook (PNG) |
 
 ## Pengaturan simulasi
 
