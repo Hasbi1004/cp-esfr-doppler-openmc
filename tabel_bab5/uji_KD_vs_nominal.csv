@@ -1,0 +1,5 @@
+P/D,K_D (pcm),selisih thd nominal (pcm),ketidakpastian (pcm),selisih/σ,perubahan relatif (%),bermakna (>2σ)
+1.12,-741,98,25,3.9,-11.7,ya
+1.15,-789,49,26,1.9,-5.9,tidak
+1.21,-868,-29,25,1.2,3.4,tidak
+1.25,-964,-125,25,4.9,14.9,ya

@@ -1,0 +1,3 @@
+Besaran,kemiringan (pcm per satuan P/D),ketidakpastian,kemiringan/sigma,"perubahan per 0,01 P/D (pcm)",chi2 tereduksi,sisa terbesar (pcm)
+K_D utama,-1642,177,9.3,-16.4,0.65,15
+K_D regresi,-1393,118,11.8,-13.9,0.11,5

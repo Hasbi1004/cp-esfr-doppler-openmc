@@ -1,0 +1,7 @@
+Sumber,K_D (pcm),ketidakpastian (pcm)
+"Penelitian ini, K_D utama (pin-cell, 1500,15-2500 K)",-839,18
+"Penelitian ini, K_D regresi (pin-cell, 600-2500 K)",-897,6
+"Islam [14], OpenMC ENDF/B-VII.1 (teras penuh)",-730,10
+"Islam [14], rentang lima pustaka (teras penuh)",-799 s.d. -628,-
+"Rata-rata peserta benchmark, dikutip Islam [14]",-905,64
+"Rata-rata peserta benchmark NEA [16], BOC",-895,-
